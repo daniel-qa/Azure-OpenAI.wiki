@@ -1,4 +1,4 @@
-# Chat Completions 和  AI 助手 (Assistants API)
+# Chat Completions API 和  AI 助手 (Assistants API)
 
  主要功能   | 聊天完成 (Chat Completions) | AI 助手 (Assistants API) |
 |------------|----------------------------|--------------------------|
