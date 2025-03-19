@@ -1,5 +1,20 @@
 # Chat Completions API 和  AI 助手 (Assistants API)
 
+
+**Responses API** 會取代 Assistants API
+
+另外，OpenAI还希望从基本原则出发，为这些工具设计最佳的API。
+
+2023年推出的Chat Completions和GPT-3.5 Turbo中，所有的API交互都仅限于文本输入和输出。
+
+此后，OpenAI又引入了多模态功能，包括图像、音频。
+
+
+
+
+***
+
+
  主要功能   | 聊天完成 (Chat Completions) | AI 助手 (Assistants API) |
 |------------|----------------------------|--------------------------|
 | **用途**   | 生成基於對話的 AI 回應       | 提供更複雜、可持續的 AI 助手 |
