@@ -33,7 +33,6 @@ ChatResponseMessage result = response.Value.Choices[0].Message;
 Console.WriteLine(result.Content);
 
 Console.WriteLine("Finish");
-
 ```
 
 
